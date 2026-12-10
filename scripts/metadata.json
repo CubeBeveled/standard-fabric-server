@@ -1,9 +1,10 @@
 {
-  "version": "5",
+  "version": "7",
   "collectionID": "jIKTSUDZ",
   "projectID": "r5ygbOIe",
   "fabricVersion": "0.20.1",
   "versions": [
+    "26.4",
     "26.3",
     "26.2",
     "26.1.2",
